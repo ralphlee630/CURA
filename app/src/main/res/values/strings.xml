@@ -1,0 +1,78 @@
+<resources>
+    <!-- App name -->
+    <string name="app_name">CURA</string>
+
+    <!-- Titles -->
+    <string name="health_tips_title">🩺 Health Tips</string>
+    <string name="nutrition_title">🥗 Nutrition &amp; Diet</string>
+    <string name="physical_activity_title">🏃 Physical Activity</string>
+    <string name="sleep_title">💤 Sleep &amp; Rest</string>
+    <string name="hygiene_title">🧼 Hygiene &amp; Safety</string>
+    <string name="mental_title">🧠 Mental &amp; Emotional Health</string>
+    <string name="preventive_title">🩹 Preventive Health</string>
+    <string name="how_can_i_assist">How can I assist you?</string>
+    <string name="send_message">Send Message</string>
+    <string name="camera">📷 Camera</string>
+    <string name="photos">🖼️ Photos</string>
+    <string name="files">📁 Files</string>
+    <string name="add_attachments">Add Attachments</string>
+    <string name="message_hint">Message CURA...</string>
+    <string name="medical_services_contact">Medical Services Contact</string>
+    <string name="call_emergency_now">CALL EMERGENCY NOW</string>
+
+
+    <!-- Content: Nutrition & Diet -->
+    <string name="nutrition_text"><![CDATA[
+• Eat a balanced diet rich in fruits, vegetables, and whole grains.
+• Drink at least 8 glasses of water daily.
+• Limit processed foods, sugary drinks, and excessive salt.
+• Avoid skipping breakfast – it fuels your body for the day.
+• Choose lean protein sources such as fish, tofu, or beans.
+]]></string>
+
+    <!-- Content: Physical Activity -->
+    <string name="physical_text"><![CDATA[
+• Warm up and cool down before and after exercises.
+• Aim for at least 30 minutes of physical activity daily.
+• Walk, jog, or cycle regularly to improve endurance.
+• Take short breaks from sitting to stretch and move.
+• Consistency is key — make exercise a daily habit.
+]]></string>
+
+    <!-- Content: Sleep & Rest -->
+    <string name="sleep_text"><![CDATA[
+• Get 7–9 hours of sleep each night.
+• Keep a consistent sleep schedule, even on weekends.
+• Avoid screens and caffeine before bedtime.
+• Create a relaxing bedtime routine for better rest.
+• Rest and naps help boost productivity and focus.
+]]></string>
+
+    <!-- Content: Hygiene & Safety -->
+    <string name="hygiene_text"><![CDATA[
+• Wash and sanitize your hands regularly.
+• Clean your phone and frequently touched surfaces.
+• Stay hydrated and maintain good posture.
+• Keep a first-aid kit at home for emergencies.
+• Ensure proper food safety and storage.
+]]></string>
+
+    <!-- Content: Mental & Emotional Health -->
+    <string name="mental_text"><![CDATA[
+• Limit caffeine and sugar to reduce anxiety spikes.
+• Practice mindfulness and deep breathing.
+• Connect with supportive friends and family.
+• Take breaks from social media when needed.
+• Seek help when feeling overwhelmed — it’s okay to ask.
+]]></string>
+
+    <!-- Content: Preventive Health -->
+    <string name="preventive_text"><![CDATA[
+• Schedule regular medical checkups and screenings.
+• Keep a personal health journal for symptoms and changes.
+• Get vaccinated and stay updated on boosters.
+• Wear protective gear when needed (helmets, masks, etc.).
+• Prioritize early detection — prevention is better than cure.
+]]></string>
+</resources>
+

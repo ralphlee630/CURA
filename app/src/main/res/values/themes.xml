@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ✅ App-wide Theme based on AppCompat -->
+    <style name="Theme.CURA" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Customize colors -->
+        <item name="colorPrimary">#2196F3</item>
+        <item name="colorPrimaryDark">#1976D2</item>
+        <item name="colorAccent">#4CAF50</item>
+        <item name="android:statusBarColor">#1976D2</item>
+        <item name="android:windowBackground">#90AFC5</item>
+    </style>
+
+</resources>
